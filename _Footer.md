@@ -1,1 +1,1 @@
-This is a page of the wiki for the SeedVault.L-GPT aka codename Project FireSeed
+This is a page of the GitHub wiki for the SeedVault.L-GPT aka codename Project FireSeed
