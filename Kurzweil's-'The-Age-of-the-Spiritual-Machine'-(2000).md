@@ -294,3 +294,19 @@ Source: Conversation with Bing, 22/01/2024
 (4) The Age of Spiritual Machines: When Computers Exceed Human Intelligence. https://www.amazon.com.au/Age-Spiritual-Machines-Computers-Intelligence/dp/0140282025.
 
 (5) goodreads.com. https://www.goodreads.com/book/show/83533.The_Age_of_Spiritual_Machines.
+
+When was the Australian publication of the work?
+
+The Australian publication of "The Age of Spiritual Machines" by Ray Kurzweil was on 1 January 2000. The book was published by Penguin and is available in paperback format, consisting of 400 pages. This work has been influential in shaping discussions about the future of artificial intelligence and its potential impact on society. Kurzweil's predictions about the exponential growth of technology and the concept of the Singularity have sparked extensive debate about the ethical, societal, and existential implications of advanced AI. The book continues to be a significant reference in the field of AI and its potential to intersect with human consciousness and experience.
+
+Citations:
+[1] Music, Dance and Art - DevelopmentEducation.ie https://developmenteducation.ie/feature/a-focus-on-aboriginal-australia/music-dance-and-art/
+
+[2] Comparing traditional and contemporary styles of Indigenous dance https://indigenousknowledge.unimelb.edu.au/curriculum/resources/comparing-traditional-and-contemporary-styles-of-indigenous-dance
+
+[3] The Age of Spiritual Machines by RAY KURZWEIL https://www.penguin.com.au/books/the-age-of-spiritual-machines-9780140282023
+
+[4] The Age of Spiritual Machines - Dymocks https://www.dymocks.com.au/book/the-age-of-spiritual-machines-by-ray-kurzweil-and-ray-kurzweil-9780140282023
+
+[5] Untitled http://www.thelabco.co.kr/shop/bannerhit.php?bn_id=3&url=http%3A%2F%2Fipbk6z12nov43.%D0%B3%D1%80%D0%B8%D0%BD%D1%82%D0%BE%D1%80%D0%B8%D1%8F.%D1%80%D1%84
+
