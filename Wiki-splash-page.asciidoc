@@ -1,5 +1,5 @@
 Welcome to the SeedVault.L-GPT Wiki!
 
-link:index.html[Docs]
+link:AsciiDoc Markdown Syntax[AsciiDoc Markdown Syntax]
 
 link:index.html[Docs]
