@@ -1,4 +1,4 @@
- **In the context of Large Language Models (LLMs), a finite context window refers to the limited amount of text that the model can access and process at a given time to make predictions.** It's like the model's immediate "working memory" for understanding language.
+**In the context of Large Language Models (LLMs), a finite context window refers to the limited amount of text that the model can access and process at a given time to make predictions.** It's like the model's immediate "working memory" for understanding language.
 
 **Here's a breakdown of how it works:**
 
