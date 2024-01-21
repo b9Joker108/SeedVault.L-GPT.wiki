@@ -1,6 +1,6 @@
 Welcome to the SeedVault.L-GPT Wiki!
 
-If you would like to contribute to the wiki, the link:AsciiDoc-Markdown-Syntax[AsciiDoc Markdown Syntax] page provides a number of commonly required .adoc syntax elemts for your convenience, along with an curated list of linkages for more detailed information. 
+If you would like to contribute to the Wiki, the link:AsciiDoc-Markdown-Syntax[AsciiDoc Markdown Syntax] page provides a number of commonly required .adoc syntax elements for your convenience, along with a curated list of linkages for more detailed information. 
 
 https://github.com/b9Joker108/SeedVault.L-GPT/wiki/AsciiDoc-Markdown-Syntax
 
