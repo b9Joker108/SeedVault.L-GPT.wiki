@@ -1,0 +1,5 @@
+Welcome to the SeedVault.L-GPT Wiki!
+
+link:index.html[Docs]
+
+link:index.html[Docs]
