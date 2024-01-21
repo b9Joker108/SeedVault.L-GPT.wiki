@@ -278,3 +278,19 @@ Citations:
 
 [2] A year after ChatGPT’s debut, is GenAI a boon or the bane of the CISO’s existence? https://www.csoonline.com/article/1249155/a-year-after-chatgpts-debut-is-genai-a-boon-or-the-bane-of-the-cisos-existence.html
 
+Hello, this is Bing. I can provide you with some information about the Australian publication of Kurzweil's The Age of Spiritual Machines. 😊
+
+According to the web search results, the book was first published in hardcover by Viking Press on January 1, 1999¹. The Australian edition was published by Penguin Books Australia on January 1, 2000². The book was also available in paperback and Kindle formats from Amazon.com.au³⁴.
+
+I hope this information helps you to find the book you are looking for. If you have any further questions or requests, please let me know. 😊.
+
+Source: Conversation with Bing, 22/01/2024
+(1) The Age of Spiritual Machines - Wikipedia. https://en.wikipedia.org/wiki/The_Age_of_Spiritual_Machines.
+
+(2) The Age of Spiritual Machines - Penguin Books Australia. https://www.penguin.com.au/books/the-age-of-spiritual-machines-9780140282023.
+
+(3) The Age of Spiritual Machines: When Computers Exceed Human Intelligence. https://www.amazon.com.au/Age-Spiritual-Machines-Computers-Intelligence/dp/0670882178.
+
+(4) The Age of Spiritual Machines: When Computers Exceed Human Intelligence. https://www.amazon.com.au/Age-Spiritual-Machines-Computers-Intelligence/dp/0140282025.
+
+(5) goodreads.com. https://www.goodreads.com/book/show/83533.The_Age_of_Spiritual_Machines.
