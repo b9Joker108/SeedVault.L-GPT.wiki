@@ -1,0 +1,13 @@
+https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/
+
+**Links**
+
+https://asciidoctor.org - automatic!
+
+https://asciidoctor.org[Asciidoctor]
+
+link:++https://example.org/?q=[a b]++[URL with special characters]
+
+https://example.org/?q=%5Ba%20b%5D[URL with special characters]
+
+link:index.html[Docs]
