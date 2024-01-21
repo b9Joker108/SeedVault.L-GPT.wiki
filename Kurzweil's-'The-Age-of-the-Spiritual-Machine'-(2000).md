@@ -308,5 +308,4 @@ Citations:
 
 [4] The Age of Spiritual Machines - Dymocks https://www.dymocks.com.au/book/the-age-of-spiritual-machines-by-ray-kurzweil-and-ray-kurzweil-9780140282023
 
-[5] Untitled http://www.thelabco.co.kr/shop/bannerhit.php?bn_id=3&url=http%3A%2F%2Fipbk6z12nov43.%D0%B3%D1%80%D0%B8%D0%BD%D1%82%D0%BE%D1%80%D0%B8%D1%8F.%D1%80%D1%84
 
