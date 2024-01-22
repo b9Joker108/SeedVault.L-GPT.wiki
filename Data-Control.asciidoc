@@ -1,0 +1,63 @@
+# Data Control
+
+**I regards to my repository: https://github.com/b9Joker108/SeedVault.L-GPT, please analyse, contextualise and critique: "You cannot build large data projects, until you learn data control.", in relation to the repository.**
+
+Hello, this is Bing. I can help you with your request. 😊
+
+The statement "You cannot build large data projects, until you learn data control." is a general assertion that implies a causal relationship between data control and data project success. Data control is management oversight of information policies for an organization’s information¹. It involves monitoring and restricting the transfer of files containing sensitive data, identifying and resolving data quality issues, and ensuring compliance with data regulations¹².
+
+Your repository, SeedVault.L-GPT, is a project that aims to create a free and open source, local GPT, that functions as a knowledge 'seed vault' to kick-start humanity's regeneration and community development in the event of a cataclysm or apocalypse⁵. It is based on the ChatGPT model, which is a conversational AI system that can answer questions, generate creative content, and learn from user feedback⁴.
+
+To analyse the statement in relation to your repository, we can consider the following questions:
+
+- What are the data sources and types that your project uses or generates?
+- How do you ensure the security, privacy, and quality of your data?
+- How do you comply with the data regulations and ethical standards of your domain?
+- How do you measure and improve the performance and accuracy of your project?
+
+To contextualise the statement, we can compare and contrast your project with other similar or related projects, such as:
+
+- Seedvault, a backup application for the Android Open Source Project³, which also uses encryption and storage devices to protect user data.
+- DALL·E, an image generation model that can create images from text descriptions⁴, which also uses GPT technology and creative content generation.
+- Wikipedia, a free online encyclopedia that anyone can edit, which also serves as a knowledge base and a community platform.
+
+To critique the statement, we can evaluate its validity, relevance, and implications for your project, such as:
+
+- Is the statement true or false, and why?
+- Is the statement relevant or irrelevant, and why?
+- What are the benefits or drawbacks of learning data control for your project?
+- What are the challenges or opportunities of building large data projects with or without data control?
+
+These are some possible ways to analyse, contextualise and critique the statement "You cannot build large data projects, until you learn data control." in relation to your repository. I hope this helps you with your project. 😊
+
+Source: Conversation with Bing, 22/01/2024
+(1) Data Control: Definition and Benefits | Egnyte. https://www.egnyte.com/guides/governance/data-control.
+
+(2) What Types of Data Controls Are There? | Immuta. https://www.immuta.com/blog/most-common-types-of-data-controls/.
+
+(3) GitHub - b9Joker108/SeedVault.L-GPT: I am principally learning *NIX .... https://github.com/b9Joker108/SeedVault.L-GPT.
+
+(4) ChatGPT - OpenAI. https://openai.com/chatgpt.
+
+(5) GitHub - seedvault-app/seedvault: A backup application for the Android .... https://github.com/seedvault-app/seedvault.
+
+## Why do I need to implement data control best practice for this repository's project?
+
+Data control best practice is important for any data project, especially for one that involves large and sensitive data sets, such as your repository's project. Data control can help you achieve the following goals:
+
+- **Security**: Data control can help you protect your data from unauthorized access, modification, or deletion. You can use encryption, authentication, authorization, and auditing techniques to ensure data security¹².
+- **Quality**: Data control can help you maintain and improve the quality of your data, such as accuracy, completeness, consistency, and timeliness. You can use data validation, cleansing, standardization, and enrichment techniques to ensure data quality¹³.
+- **Compliance**: Data control can help you comply with the data regulations and ethical standards of your domain, such as privacy, consent, and ownership. You can use data policies, rules, and roles to ensure data compliance¹⁴.
+- **Performance**: Data control can help you optimize the performance and accuracy of your project, such as data processing, analysis, and generation. You can use data integration, transformation, and indexing techniques to ensure data performance¹ .
+
+By implementing data control best practice, you can enhance the value and usability of your data, and ensure the success and sustainability of your project. 😊
+
+Source: Conversation with Bing, 22/01/2024
+(1) 20 Data Management Best Practices: Strategies That Work - Intellspot. https://www.intellspot.com/data-management-best-practices/.
+
+(2) 7 Best Practices for Successful Data Management | Tableau. https://www.tableau.com/learn/articles/data-management-best-practices.
+
+(3) Data Management: Principles, Tools, and Best Practices - NetApp. https://bluexp.netapp.com/blog/clc-blg-data-management-principles-tools-and-best-practices.
+
+(4) Data Access Governance Best Practice Guide - Netwrix. https://www.netwrix.com/Data_Access_Governance_Best_Practice_Guide.html.
+
