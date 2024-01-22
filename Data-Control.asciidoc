@@ -61,3 +61,22 @@ Source: Conversation with Bing, 22/01/2024
 
 (4) Data Access Governance Best Practice Guide - Netwrix. https://www.netwrix.com/Data_Access_Governance_Best_Practice_Guide.html.
 
+## In relation to this project, what would be the data control best practices, and key performance indicators?
+
+Data control best practices are the methods and standards that ensure the security, quality, compliance, and performance of your data. For your project, which involves creating a local GPT model that functions as a knowledge 'seed vault', some of the data control best practices are:
+
+- Encrypting and backing up your data to prevent unauthorized access or loss of information
+- Validating and cleansing your data to remove errors, duplicates, or inconsistencies
+- Standardizing and enriching your data to improve its usability and value
+- Following the data regulations and ethical guidelines of your domain, such as respecting intellectual property rights and obtaining consent from data sources
+- Integrating and transforming your data to optimize its processing, analysis, and generation
+
+Sure, I will continue with the key performance indicators for your project. 😊
+
+Key performance indicators are the metrics that measure the progress and success of your project. For your project, which aims to mimic a certain style of writing and generate creative content, some of the key performance indicators are:
+
+- **Accuracy**: The degree to which your model produces correct and relevant answers or content for a given input or prompt. You can use metrics such as perplexity, BLEU, or ROUGE to measure accuracy .
+- **Diversity**: The degree to which your model produces varied and novel answers or content for a given input or prompt. You can use metrics such as entropy, distinct, or self-BLEU to measure diversity .
+- **Engagement**: The degree to which your model attracts and retains the interest and attention of the users or readers. You can use metrics such as click-through rate, retention rate, or feedback score to measure engagement .
+
+These are some of the data control best practices and key performance indicators for your project. I hope this helps you with your project. 😊
