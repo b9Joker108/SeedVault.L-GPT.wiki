@@ -6,13 +6,5 @@ The paper evaluates the Transformer on two machine translation tasks: English-to
 
 The paper concludes by discussing the advantages and limitations of the Transformer, and suggesting some possible directions for future research.
 
-Source: Conversation with Bing, 23/01/2024
-(1) [1706.03762] Attention Is All You Need - arXiv.org. https://arxiv.org/abs/1706.03762.
 
-(2) Attention Is All You Need - arXiv.org. https://arxiv.org/pdf/1706.03762v5.pdf.
-
-(3) [1706.03762] Attention Is All You Need - ar5iv. https://ar5iv.labs.arxiv.org/html/1706.03762.
-
-(4) arXiv:1706.03762v7 [cs.CL] 2 Aug 2023. https://arxiv.org/pdf/1706.03762.pdf.
-
-(5) undefined. https://doi.org/10.48550/arXiv.1706.03762.
+Vaswani, Ashish;  Shazeer, Noam & Parmar, Niki, et al. (2017 [v.1], revised 2023 [v.7], online). 'Attention Is All You Need'. arXiv.org>cs>arXiv:1706.03762v7. Source: https://doi.org/10.48550/arXiv.1706.03762 (accessed: Wednesday January 24 ,2024) 
