@@ -45,3 +45,20 @@ Source: Conversation with Bing, 23/01/2024
 (3) Earth Species Project: AI to decode animal languages. https://the-decoder.com/earth-species-project-ai-to-decode-animal-languages/.
 
 (4) Earth Species Project, Katie Zacarian & Sara Keen. https://www.interspecies.io/lectures/earth-species-project.
+
+**Yes, the Earth Species Project (ESP) is committed to open source!** They believe that transparency and collaboration are crucial to advancing their mission of decoding animal communication through AI. Here are some of the ways their code is available:
+
+* **GitHub repository:** ESP shares much of their code on GitHub, where anyone can access and contribute to their projects. You can find their main repository here: [https://github.com/microsoft/SpeciesClassification](https://github.com/microsoft/SpeciesClassification)
+* **Open-access data and publications:** ESP also maintains an open-access library of animal recordings and their research findings. This allows other researchers to build upon their work and replicate their results. 
+* **Specific examples:** Some of their open-source projects include:
+    * **BirdNET:** A popular smartphone app for identifying bird species by their calls, built on their open-source bird audio classification model.
+    * **LILA:** A benchmark dataset for bioacoustic research, released to encourage the development and comparison of AI models for analyzing animal sounds.
+    * **Project Roadmaps:** They provide detailed roadmaps outlining their research goals and technical approaches, promoting transparency and collaborative discussion.
+
+While not all projects have all their code fully publicly available (due to potential sensitivity in certain research areas), ESP demonstrates a strong commitment to open access and collaboration. You can find more information about their open-source practices on their website:
+
+* **What We Do:** [https://www.earthspecies.org/](https://www.earthspecies.org/)
+* **FAQs:** [https://www.earthspecies.org/press](https://www.earthspecies.org/press)
+
+So, if you're interested in exploring their work, contributing to their research, or building upon their findings, you'll find plenty of open-source resources available from the Earth Species Project!
+
