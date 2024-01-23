@@ -1,0 +1,31 @@
+# Earth Species Project: Demystifying Animal Communication with AI
+
+The Earth Species Project (ESP) is a non-profit research lab and impact organization on a fascinating mission: **decoding non-human communication using artificial intelligence (AI)**. Founded in 2017, ESP believes that understanding the languages of other species can revolutionize our relationship with nature, driving more effective conservation and fostering deeper respect for the biosphere.
+
+**Here's what makes ESP unique:**
+
+* **Focus on AI for Non-human Communication:** ESP pioneers the use of AI to analyze animal vocalizations, gestures, and other communication signals. They develop machine learning models to identify patterns and meaning in these signals, ultimately aiming to "translate" them into understandable terms.
+* **Impact-Driven Research:** ESP's research isn't solely academic. They translate their findings into practical tools for conservationists and ecologists. For example, their work on automatic source separation helps researchers distinguish individual voices in animal choruses, advancing field studies.
+* **Open Access Data and Knowledge:** ESP prioritizes transparency and collaboration. They maintain an open-access library of animal recordings and their research findings, encouraging further exploration and innovation in the field.
+
+**Some of ESP's exciting projects include:**
+
+* **Decoding whale communication:** Analyzing the complex vocalizations of humpback whales to understand their social interactions and feeding behaviors.
+* **Automatic speaker identification:** Distinguishing individual voices in bird calls and primate chatter, shedding light on social dynamics and individual roles within groups.
+* **Generating synthetic animal calls:** Mimicking animal vocalizations through AI to study their responses and test communication hypotheses.
+
+**ESP's work carries far-reaching implications:**
+
+* **Improved conservation practices:** Understanding animal communication can help us monitor wildlife populations, identify threats, and design more effective conservation strategies.
+* **Ethical relationship with nature:** Recognizing the complexity and richness of animal communication could foster greater respect and empathy towards other species.
+* **Advancements in AI and language understanding:** ESP's research pushes the boundaries of AI, contributing to broader developments in language processing and communication technologies.
+
+**Want to learn more?** Explore these resources:
+
+* **ESP website:** [https://www.earthspecies.org/](https://www.earthspecies.org/)
+* **FAQs:** [https://www.earthspecies.org/press](https://www.earthspecies.org/press)
+* **What We Do:** [https://www.earthspecies.org/](https://www.earthspecies.org/)
+* **Earth Species Project on LinkedIn:** [https://www.linkedin.com/posts/jarrodhaas_neurips-neurips2019-deeplearning-activity-6611488481610997760-YZde](https://www.linkedin.com/posts/jarrodhaas_neurips-neurips2019-deeplearning-activity-6611488481610997760-YZde)
+
+The Earth Species Project is a groundbreaking initiative bringing us closer to understanding the wonders of non-human communication. As their research progresses, we can anticipate a future where humans and other species communicate with greater understanding and respect, building a more harmonious relationship with the natural world.
+
