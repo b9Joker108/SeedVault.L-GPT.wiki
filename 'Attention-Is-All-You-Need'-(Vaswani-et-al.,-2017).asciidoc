@@ -1,0 +1,18 @@
+#  'Attention Is All You Need' (Vaswani, _et al_., 2017)
+
+The paper proposes a new network architecture, called the Transformer, for sequence transduction tasks such as machine translation and language modeling. The Transformer is based on attention mechanisms, which allow the model to focus on different parts of the input and output sequences. The paper claims that attention mechanisms are more effective and efficient than recurrent or convolutional neural networks, which are commonly used for sequence modeling. The paper also introduces some novel techniques, such as scaled dot-product attention, multi-head attention, and positional encoding, to improve the performance and expressiveness of the attention-based model.
+
+The paper evaluates the Transformer on two machine translation tasks: English-to-German and English-to-French. The paper shows that the Transformer achieves state-of-the-art results on both tasks, surpassing previous models, including ensembles, by a large margin. The paper also demonstrates that the Transformer is more parallelizable and requires less training time than other models. The paper further applies the Transformer to English constituency parsing and shows that it can generalize well to other tasks with large or limited training data.
+
+The paper concludes by discussing the advantages and limitations of the Transformer, and suggesting some possible directions for future research.
+
+Source: Conversation with Bing, 23/01/2024
+(1) [1706.03762] Attention Is All You Need - arXiv.org. https://arxiv.org/abs/1706.03762.
+
+(2) Attention Is All You Need - arXiv.org. https://arxiv.org/pdf/1706.03762v5.pdf.
+
+(3) [1706.03762] Attention Is All You Need - ar5iv. https://ar5iv.labs.arxiv.org/html/1706.03762.
+
+(4) arXiv:1706.03762v7 [cs.CL] 2 Aug 2023. https://arxiv.org/pdf/1706.03762.pdf.
+
+(5) undefined. https://doi.org/10.48550/arXiv.1706.03762.
