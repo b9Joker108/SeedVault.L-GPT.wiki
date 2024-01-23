@@ -29,3 +29,19 @@ The Earth Species Project (ESP) is a non-profit research lab and impact organiza
 
 The Earth Species Project is a groundbreaking initiative bringing us closer to understanding the wonders of non-human communication. As their research progresses, we can anticipate a future where humans and other species communicate with greater understanding and respect, building a more harmonious relationship with the natural world.
 
+The Earth Species Project is a non-profit organization that aims to use artificial intelligence to decode non-human communication. They believe that understanding the languages of other species will transform our relationship with the rest of nature. They are also building solutions that support conservation impact today.
+
+Some of their projects include:
+
+- Generating novel vocalizations for different animal species, such as chiff-chaffs, humpback whales, and zebra finches, and testing them through interactive playback experiments.
+- Developing open-source tools and datasets for bioacoustics research and analysis, such as the ESP Library and the ESP Open Data Portal.
+- Collaborating with biologists and conservationists to apply AI to various challenges, such as monitoring endangered species, detecting illegal hunting, and studying animal behavior and culture.
+
+Source: Conversation with Bing, 23/01/2024
+(1) Earth Species Project. https://www.earthspecies.org/.
+
+(2) About Us - Earth Species Project. https://www.earthspecies.org/about-us.
+
+(3) Earth Species Project: AI to decode animal languages. https://the-decoder.com/earth-species-project-ai-to-decode-animal-languages/.
+
+(4) Earth Species Project, Katie Zacarian & Sara Keen. https://www.interspecies.io/lectures/earth-species-project.
