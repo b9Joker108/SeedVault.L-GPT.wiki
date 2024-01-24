@@ -1,0 +1,24 @@
+## VOYAGER: An Open-Ended Embodied Agent with Large Language Models
+
+**Summary:**
+
+VOYAGER is a pioneering system that combines large language models (LLMs) with embodied agents to create an open-ended learning experience in Minecraft. Unlike traditional reinforcement learning approaches, VOYAGER prioritizes exploration and discovery, enabling the agent to continuously acquire new skills and make novel discoveries without human intervention.
+
+**Key Points:**
+
+* **Open-Ended Learning:** VOYAGER operates in a vast and open-ended environment like Minecraft, constantly seeking new challenges and tasks to learn from. This is a significant departure from closed-loop training environments often used in AI research.
+* **LLM-powered Skills Acquisition:** VOYAGER leverages the vast knowledge and reasoning capabilities of LLMs to develop and retain complex skills. It interacts with GPT-4 through black-box queries, bypassing the need for model fine-tuning, making it flexible and adaptable.
+* **Iterative Prompting Mechanism:** VOYAGER employs a unique iterative prompting mechanism that incorporates feedback from the environment, execution errors, and self-verification to continuously improve its skills and programs. This allows it to learn from both successes and failures.
+* **Automatic Curriculum:** VOYAGER boasts an automatic curriculum that prioritizes exploration and maximizes the agent's exposure to diverse experiences. This ensures the agent is constantly seeking new knowledge and pushing its boundaries.
+* **Skill Library:** VOYAGER builds a growing library of executable code representing its acquired skills. These skills are temporally extended, interpretable, and compositional, allowing it to combine them in creative ways to tackle new challenges.
+* **Impressive Results:** VOYAGER outperforms previous state-of-the-art systems in Minecraft, achieving superior results in terms of item acquisition, tech tree progression, and travel distance. 
+
+**Overall, VOYAGER represents a significant advancement in the field of open-ended embodied learning. Its ability to leverage LLMs, continuously learn and adapt, and explore vast environments opens up exciting possibilities for the future of AI development.**
+
+**Additional Notes:**
+
+* The paper is available on arXiv: [https://openreview.net/pdf?id=pAMNKGwja6](https://openreview.net/pdf?id=pAMNKGwja6)
+* The code and prompts are open-sourced at: [https://github.com/MineDojo/Voyager](https://github.com/MineDojo/Voyager)
+* While the provided summary focuses on the paper's key points, further details and technical aspects can be found in the full paper.
+
+I hope this summary is helpful! If you have any further questions about VOYAGER or would like me to elaborate on specific aspects of the paper, please feel free to ask.
