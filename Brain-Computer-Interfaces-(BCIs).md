@@ -1,3 +1,6 @@
+I have known for quite some time, for quite a number of years in fact, that humans have become able to control computers and all that offers, including mechanised prosthetics, and robotics, and all the facility that may potentially provide. Therefore, humans have had the capacity to augment their biological logical system and abilities with Cybernetics. But, till today, I wasn't aware how much this technology had progressed. Namely, to Brain Computer Interfaces (BCIs). I am at-once, surprised but not surprised, with how much the technology has progressed. It is also worth noting, that technology is always far more advanced with much more facility, than is generally publicly known, and openly disseminated. Given this truism, it gives me pause how far this technology may have already progressed and how soon it will interface with Generative AI and LLMs, and DL, not just mediated through a technological digital agency, but by the enhanced individual directory. 
+
+
 ## Neuralink: Decoding the Brain-Computer Interface
 
 Neuralink is a neurotechnology company founded by Elon Musk in 2016, aiming to develop **brain-computer interfaces (BCIs)**. These interfaces would allow for direct communication between the brain and computers, potentially revolutionizing various fields like medicine, entertainment, and human augmentation.
