@@ -112,3 +112,37 @@ It's possible you misremembered or misinterpreted the reference, or perhaps ther
 I want to be transparent and learn from my mistakes. Can you offer any further details about the LLM you remember being mentioned as directly inspired by the Thousand Brains Theory? Knowing the specific time stamp or context where it was discussed would be incredibly helpful for me to understand your perspective and improve my accuracy in the future.
 
 Thank you for your patience and understanding.
+
+Bing said:
+
+The YouTube video is a podcast episode where Jeff Hawkins, a neuroscientist and co-founder of Numenta, discusses his book A Thousand Brains and his theory of intelligence. He explains how the human brain consists of thousands of cortical columns, each capable of creating a model of the world and making predictions. He also talks about how this theory can inspire new approaches to artificial intelligence and machine learning, such as using sparse representations, reference frames, and voting mechanisms. He also answers questions from the hosts and the audience about various topics related to neuroscience and AI.
+
+According to the web search results, LLMs are large language models that can generate human-like responses to natural language queries based on massive data sets¹. They are used for chatbots, code generation, creative writing, and more. Some examples of LLMs are GPT-3 and 4, LaMDA, PaLM, BLOOM, XLM-RoBERTa, NeMO, XLNet, Co:here, and GLM-130B¹²³. In the video, Hawkins mentions GPT-3 and 4 as examples of LLMs that are impressive but not intelligent, as they lack the ability to understand the meaning and context of the text they generate. He also mentions that LLMs are not the best way to build AI, as they require a lot of data and compute power, and they do not capture the essence of how the brain works. He suggests that a better way to build AI is to use his thousand brains theory and the principles of cortical columns⁴.
+
+Source: Conversation with Bing, 01/02/2024
+(1) What are LLMs, and how are they used in generative AI?. https://www.computerworld.com/article/3697649/what-are-large-language-models-and-how-are-they-used-in-generative-ai.html.
+(2) Large Language Models (LLMs) with Google AI | Google Cloud. https://cloud.google.com/ai/llms.
+(3) Large language models (LLMs): what, why, how? | Ubuntu. https://ubuntu.com/blog/what-are-large-language-models-llms.
+(4) LMMS - Download. https://lmms.en.softonic.com/.
+(5) What are large language models? | IBM. https://www.ibm.com/topics/large-language-models.
+(6) Berry Street Education Model – Learning and Resources. https://www.berrystreet.org.au/learning-and-resources/berry-street-education-model.
+(7) Resource. https://www.aitsl.edu.au/tools-resources/resource/explicit-language-teaching-illustration-of-practice.
+(8) Tools and resources. https://workplace.ourwatch.org.au/tools-and-resources/.
+(9) #59 JEFF HAWKINS - Thousand Brains Theory - YouTube. https://www.youtube.com/watch?v=6VQILbDqaI4.
+(10) Jeff Hawkins: The Thousand Brains Theory of Intelligence - YouTube. https://www.youtube.com/watch?v=Z1KwkpTUbkg.
+(11) Jeff Hawkins: Thousand Brains Theory | Machine Learning Street Talk Podcast. https://www.numenta.com/resources/videos/jeff-hawkins-ml-street-talk-podcast/.
+(12) Thousand Brains Theory by Jeff Hawkins | Ep. 59 — Eightify. https://eightify.app/summary/economics-and-finance/thousand-brains-theory-by-jeff-hawkins-ep-59.
+(13) undefined. https://www.patreon.com/mlstThe.
+(14) undefined. https://codecademy.com.
+(15) undefined. http://www.magbreakthrough.com/lex.
+(16) undefined. https://expressvpn.com/lexpod.
+(17) undefined. https://www.eightsleep.com/lex.
+(18) undefined. https://blinkist.com/lex.
+(19) undefined. https://amzn.to/3AmxJt7.
+(20) undefined. https://numenta.com/.
+(21) undefined. https://lexfridman.com/podcast.
+(22) undefined. https://apple.co/2lwqZIr.
+(23) undefined. https://spoti.fi/2nEwCF8.
+(24) undefined. https://lexfridman.com/feed/podcast/.
+
+
