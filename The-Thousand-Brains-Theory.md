@@ -146,3 +146,54 @@ Source: Conversation with Bing, 01/02/2024
 (24) undefined. https://lexfridman.com/feed/podcast/.
 
 
+Please summarise The Thousand Brains Theory
+
+The Thousand Brains Theory of Intelligence, proposed by Jeff Hawkins, suggests that the brain does not learn one model of an object or concept, but rather builds many models of each object using different inputs. These models, created in different parts of the brain, vote together to reach a consensus on what is being perceived. The theory views the neocortex as a collection of thousands of mini-brains, each generating and refining its own predictions. This framework provides a new perspective on intelligence and has implications for artificial intelligence. Hawkins' book, "A Thousand Brains: A New Theory of Intelligence," delves into this theory and its potential impact on the future of machine intelligence. It also discusses the limitations of current artificial intelligence and the potential risks associated with developing human-level artificial intelligence. The theory challenges traditional views of how the brain works and offers a novel explanation for the brain's ability to understand the world.
+
+Citations:
+[1] The Thousand Brains Theory of Intelligence https://www.numenta.com/blog/2019/01/16/the-thousand-brains-theory-of-intelligence/
+[2] A Thousand Brains Summary of Key Ideas and Review | Jeff Hawkins - Blinkist https://www.blinkist.com/en/books/a-thousand-brains-en
+[3] A Thousand Brains - book review & summary. https://plugaru.org/2021/03/10/a-thousand-brains/
+[4] A Thousand Brains: A New Theory of Intelligence by Jeff Hawkins https://www.publishersweekly.com/9781541675810
+[5] A New Theory Of Intelligence: Review of “A Thousand Brains” by Jeff Hawkins https://www.forbes.com/sites/calumchace/2021/03/23/a-new-theory-of-intelligence-review-of-a-thousand-brains-by-jeff-hawkins/
+
+By Perplexity at https://www.perplexity.ai/search/8410aa8e-dfcb-41b3-bdf9-824e45a7ed1c?s=m
+
+what evidence supports the thousand brains theory
+
+The Thousand Brains Theory of Intelligence, proposed by Jeff Hawkins, is supported by several pieces of evidence:
+
+1. **Neurobiological Basis**: The theory is rooted in the neurobiology of the brain, specifically the structure and function of the neocortex. It aligns with the known organization of the neocortex into thousands of repeating units called cortical columns[1].
+
+2. **Predictive Processing**: The theory aligns with the concept of predictive processing in neuroscience, which suggests that the brain generates and refines predictions about the world. In the Thousand Brains Theory, each mini-brain (cortical column) generates and refines its own predictions, which are then combined to form a consensus[3].
+
+3. **Applicability to AI**: The theory has implications for artificial intelligence (AI) and has been described as a framework that experts can apply to create general AI. It provides a biologically constrained approach to understanding intelligence, which may inform the development of AI systems[2].
+
+4. **Computational Model**: Hawkins and his research team have developed a computational model based on the principles of the Thousand Brains Theory. This model demonstrates how future AI systems can overcome certain limitations by adopting the computational principles of the neocortex[2].
+
+5. **Published Works**: Hawkins has published works, including his book "A Thousand Brains: A New Theory of Intelligence," which delves into the theory and its implications. Additionally, his research team has released peer-reviewed papers outlining the framework for intelligence and cortical function based on grid cells in the neocortex[1].
+
+These pieces of evidence collectively support the Thousand Brains Theory as a novel and promising framework for understanding intelligence and its potential application to AI.
+
+Citations:
+[1] The Thousand Brains Theory of Intelligence https://www.numenta.com/blog/2019/01/16/the-thousand-brains-theory-of-intelligence/
+[2] A thousand brains: toward biologically constrained AI - Discover Applied Sciences https://link.springer.com/article/10.1007/s42452-021-04715-0
+[3] A Thousand Brains Summary of Key Ideas and Review | Jeff Hawkins - Blinkist https://www.blinkist.com/en/books/a-thousand-brains-en
+[4] Amazon.com https://www.amazon.com/Thousand-Brains-New-Theory-Intelligence/dp/1541675819
+[5] A Thousand Brains - book review & summary. https://plugaru.org/2021/03/10/a-thousand-brains/
+
+By Perplexity at https://www.perplexity.ai/search/c1382f88-b132-4810-ab7e-8c2aa6f5bac8?s=m
+
+
+what experiments have been conducted to support the thousand brains theory
+
+The search results did not provide specific experiments conducted to support the Thousand Brains Theory. However, the theory is based on the neurobiological organization of the brain, the concept of predictive processing, and the structure and function of the neocortex. Jeff Hawkins and his research team have developed a computational model based on the principles of the theory. Additionally, Hawkins has published works, including his book "A Thousand Brains: A New Theory of Intelligence," which delves into the theory and its implications. While the search results did not yield specific experiments, it is evident that the theory is grounded in neuroscientific principles and computational modeling. Further details on specific experiments supporting the theory may be available in scientific publications or research papers by Hawkins and his team.
+
+Citations:
+[1] A Thousand Brains: A New Theory of Intelligence - Amazon.com.au https://www.amazon.com.au/Thousand-Brains-New-Theory-Intelligence/dp/1541675797
+[2] Is this how your brain works? https://www.gatesnotes.com/A-Thousand-Brains
+[3] The Thousand Brains Theory of Intelligence https://www.numenta.com/blog/2019/01/16/the-thousand-brains-theory-of-intelligence/
+[4] A thousand brains: toward biologically constrained AI - Discover Applied Sciences https://link.springer.com/article/10.1007/s42452-021-04715-0
+[5] A Thousand Brains: A New Theory of Intelligence : Hawkins, Jeff https://www.amazon.com.au/Thousand-Brains-New-Theory-Intelligence/dp/1541675819
+
+By Perplexity at https://www.perplexity.ai/search/6f725c37-5dd8-4a9a-afb6-3a2c982853a5?s=m
